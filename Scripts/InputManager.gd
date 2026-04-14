@@ -12,14 +12,16 @@ var deck_reference
 func _ready() -> void:
 	card_manager_reference = $"../CardManager"
 	deck_reference = $"../Deck"
-
+#
 func _input(event):
 		if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
 				emit_signal("left_mouse_button_clicked")
+				raycast_at_cursor()
 			else:
+				pass
 				emit_signal("left_mouse_button_released")
-
+#
 func raycast_at_cursor():
 	var space_state = get_world_2d().direct_space_state
 	var parameters = PhysicsPointQueryParameters2D.new()
