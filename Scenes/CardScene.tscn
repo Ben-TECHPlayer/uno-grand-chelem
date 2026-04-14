@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dhwxqxdwabbmj"]
+[gd_scene load_steps=8 format=3 uid="uid://dhwxqxdwabbmj"]
 
 [ext_resource type="Script" uid="uid://bihfi28d5t315" path="res://Scripts/CardManager.gd" id="1_qn4gm"]
 [ext_resource type="PackedScene" uid="uid://bqdi33d5aidpv" path="res://Scenes/CardSlot.tscn" id="3_5kuk4"]
@@ -10,32 +10,34 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3cu1b"]
 size = Vector2(264, 372)
 
-[node name="CardScene" type="Node2D" unique_id=1263601715]
+[node name="CardScene" type="Node2D"]
 
-[node name="CardManager" type="Node2D" parent="." unique_id=1423883928]
+[node name="CardManager" type="Node2D" parent="."]
 script = ExtResource("1_qn4gm")
 
-[node name="CardSlot" parent="." unique_id=1975023571 instance=ExtResource("3_5kuk4")]
+[node name="CardSlot" parent="." instance=ExtResource("3_5kuk4")]
 position = Vector2(1125, 225)
 
-[node name="CardSlot2" parent="." unique_id=2144176858 instance=ExtResource("3_5kuk4")]
+[node name="CardSlot2" parent="." instance=ExtResource("3_5kuk4")]
 position = Vector2(1513, 215)
 
-[node name="PlayerHand" type="Node2D" parent="." unique_id=1934760729]
+[node name="PlayerHand" type="Node2D" parent="."]
 script = ExtResource("3_kkp5k")
 
-[node name="Deck" type="Node2D" parent="." unique_id=1943200269]
-position = Vector2(200, 890)
+[node name="Deck" type="Node2D" parent="."]
+position = Vector2(150, 890)
 script = ExtResource("4_kiwwe")
 
-[node name="Sprite2D" type="Sprite2D" parent="Deck" unique_id=780978756]
+[node name="Sprite2D" type="Sprite2D" parent="Deck"]
 z_index = -2
 texture = ExtResource("5_2v651")
 
-[node name="Area2D" type="Area2D" parent="Deck" unique_id=351587618]
+[node name="Area2D" type="Area2D" parent="Deck"]
+collision_layer = 4
+collision_mask = 4
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Deck/Area2D" unique_id=508597296]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deck/Area2D"]
 shape = SubResource("RectangleShape2D_3cu1b")
 
-[node name="InputManager" type="Node2D" parent="." unique_id=530830747]
+[node name="InputManager" type="Node2D" parent="."]
 script = ExtResource("6_baupy")
