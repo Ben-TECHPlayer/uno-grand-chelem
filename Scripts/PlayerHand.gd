@@ -1,14 +1,12 @@
 extends Node2D
 
-#const CARD_SCENE_PATH = "res://Scenes/Card.tscn"
 const CARD_WIDTH = 200
-const HAND_Y_POSITION = 890
+const HAND_Y_POSITION = 800
 const DEFAULT_CARD_MOVE_SPEED = 0.1
 
 var player_hand = []
 var center_screen_x
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	center_screen_x = get_viewport().size.x / 2
 
@@ -35,7 +33,7 @@ func animate_card_to_position(card, new_position, speed):
 	var tween = get_tree().create_tween()
 	tween.tween_property(card, "position", new_position, speed)
 	
-func remove_card_from_head(card):
+func remove_card_from_hand(card):
 	if card in player_hand:
 		player_hand.erase(card)
 		update_hand_positions(DEFAULT_CARD_MOVE_SPEED)

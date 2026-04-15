@@ -1,9 +1,9 @@
-[gd_scene format=3 uid="uid://dfokelxsm2fv7"]
+[gd_scene load_steps=3 format=3 uid="uid://dfokelxsm2fv7"]
 
 [ext_resource type="Script" uid="uid://c8a8jphpqkh4v" path="res://Scripts/StartScreen.gd" id="1_0on6r"]
 [ext_resource type="Texture2D" uid="uid://bb8qd3rcbbswm" path="res://Assets/logo-uno-chelem-arena.png" id="2_0on6r"]
 
-[node name="StartScreen" type="Control" unique_id=153371946]
+[node name="StartScreen" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,7 +12,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_0on6r")
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2123580166]
+[node name="CenterContainer" type="CenterContainer" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,14 +20,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1154178060]
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=101998361]
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 texture = ExtResource("2_0on6r")
 
-[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=631084899]
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 text = "DEMARRER"
 

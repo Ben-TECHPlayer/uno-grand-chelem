@@ -7,7 +7,7 @@
 size = Vector2(248, 353)
 
 [node name="Card" type="Node2D"]
-position = Vector2(150, 890)
+position = Vector2(200, 800)
 script = ExtResource("1_3p273")
 
 [node name="CardImage" type="Sprite2D" parent="."]

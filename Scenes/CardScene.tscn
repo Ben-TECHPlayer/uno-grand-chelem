@@ -25,7 +25,7 @@ position = Vector2(1513, 215)
 script = ExtResource("3_kkp5k")
 
 [node name="Deck" type="Node2D" parent="."]
-position = Vector2(150, 890)
+position = Vector2(200, 800)
 script = ExtResource("4_kiwwe")
 
 [node name="Sprite2D" type="Sprite2D" parent="Deck"]

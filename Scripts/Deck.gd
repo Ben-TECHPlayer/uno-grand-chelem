@@ -5,7 +5,6 @@ const CARD_DRAW_SPEED = 0.1
 #
 var player_deck = ["Knight", "Knight", "Knight", "Knight", "Knight"]
 #
-## Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	print($Area2D.collision_mask)
 
@@ -16,6 +15,7 @@ func draw_card():
 	if player_deck.size() == 0:
 		$Area2D/CollisionShape2D.disabled = true
 		$Sprite2D.visible = false
+		
 	var card_scene = preload(CARD_SCENE_PATH)
 	var new_card = card_scene.instantiate()
 	$"../CardManager".add_child(new_card)
